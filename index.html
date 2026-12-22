@@ -1,0 +1,71 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visita al laboratorio</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <header class="portada">
+    <h1>Visita al laboratorio</h1>
+    <p>Conoce un puesto de trabajo, escucha nuestra bienvenida y mira una tarea breve.</p>
+    <nav aria-label="Secciones">
+      <a href="#bienvenida">Escuchar la bienvenida</a>
+      <a href="#demo">Ver la demostración</a>
+    </nav>
+  </header>
+
+  <main>
+    <figure>
+      <img src="puesto.jpg" width="1280" height="720"
+        alt="Ilustración de un puesto con monitor que muestra una página web, teclado, ratón y audífonos a la derecha">
+    </figure>
+
+    <section id="bienvenida">
+      <h2>Bienvenida</h2>
+
+      <div class="ondas" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i>
+        <i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+
+      <audio controls preload="none">
+        <source src="saludo.mp3" type="audio/mpeg">
+        Tu navegador no admite audio.
+      </audio>
+
+      <details>
+        <summary>Leer la bienvenida</summary>
+        <p>¡Hola! Bienvenidos a nuestro laboratorio de informática.
+        En este puesto aprendemos a diseñar páginas web.
+        Mira la imagen y después observa cómo crear un documento de Word.</p>
+      </details>
+    </section>
+
+    <section id="demo">
+      <h2>Cómo crear un documento de Word</h2>
+
+      <video controls preload="metadata" playsinline width="1280" height="720">
+        <source src="demo.mp4" type="video/mp4">
+        <track kind="captions" src="es.vtt"
+          srclang="es" label="Español" default>
+        Tu navegador no puede reproducir este video.
+      </video>
+
+      <p>En la animación, el puntero hace doble clic en el icono
+      de Word y se abre el programa. Se elige Documento en blanco,
+      aparece una hoja y se escribe el título Feria tecnológica.
+      Al final se pulsa Guardar, se escribe el nombre Feria y
+      aparece el aviso Documento guardado.</p>
+    </section>
+  </main>
+
+  <footer>
+    Imagen, voz y animación creadas con ayuda de inteligencia artificial.
+  </footer>
+
+</body>
+</html>
